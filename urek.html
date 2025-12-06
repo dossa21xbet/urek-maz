@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="urek.css">
+</head>
+<body>
+    <!--nom su site-->
+    <h1>Bienvenue sur mon site</h1>
+    <p>Bienvenue sur mon site de gamming pour amateur</p>
+    <!--bouton de navigation-->
+     <h2 class="urek">menu</h2>
+    <nav>
+        <ul>
+            <li><a href="#presentation">presentation</a></li>
+            <li><a href="#materiels">materiels</a></li>
+            <li><a href="#inscription">inscription</a></li>
+            <li><a href="#contacts">contacts</a></li>
+        </ul>
+    </nav>
+    <!--section 1 de la navigation-->
+    <section id="presentation">
+        <h2>presentation de la page</h2>
+        <p>nous sommmes des pationnee de game et nous avons fait cette page pour vous</p>
+        <h3>nos objectif</h3>
+        <ul>
+            <li>faire de sorte que chacun aime le game</li>
+            <li>espace de discussion</li>
+            <li>nouvelle info</li>
+        </ul>
+    </section>
+    <!--section 2-->
+    <section id="materiels">
+        <h2>les differents materiaux a avoir</h2>
+        <table border="1">
+            <tr>
+                <th>equipement</th>
+                <th>quantité</th>
+            </tr>
+            <tr>
+                <td>ordinateur de gamming</td>
+                <td>1</td>
+            </tr>
+        </table>
+    </section>
+    <!--section 3-->
+    <section id="inscription">
+        <h2>inscription au club</h2>
+        <p>pour une adhesion au club, remplisez avec vos donnees</p>
+        <form>
+            <legend>info</legend>
+            <p>
+                <label>nom :</label>
+                <input type="text" name="nom" required/>
+            </p>
+            <p>
+                <label>ton kiff</label>
+                    <select name="kiff" id="contacts">
+                        <option value="rien">aucun</option>
+                        <option value="like rpg">j'aime les rpg</option>
+                        <option value="solo">solo</option>
+                        <option value="multijoueurs">multijoueurs</option>
+                    </select>
+            </p>
+            <p>
+                <label>ton niveau de joueur :</label>
+                <input type="radio" name="niveau" value="debutant" required/> debutant<br/>
+                <input type="radio" name="niveau" value="moyen" required/> moyen<br/>
+                <input type="radio" name="niveau" value="god" required/>god<br/>
+            </p>
+            <p>
+                <label>ecrit sur ton jeux</label>
+                <input type="text" name="texte" required/>
+            </p>
+            <input type="submit" name="envoyer"/>
+            <input type="reset" required/>
+        </form>
+    </section>
+</body>
+</html>

@@ -1,0 +1,186 @@
+/* CSS Simple pour site gaming */
+•	{
+    Margin : 0 ;
+    Padding : 0 ;
+    Font-family : Arial, sans-serif ;
+}
+
+Body {
+    Background : #f5f5f5 ;
+    Color : #333 ;
+    Line-height : 1.6 ;
+    Padding : 20px ;
+}
+
+H1 {
+    Color : #2c3e50 ;
+    Text-align : center ;
+    Margin : 20px 0 ;
+    Font-size : 2em ;
+}
+
+H2 {
+    Color : #3498db ;
+    Margin : 25px 0 15px ;
+    Border-bottom : 2px solid #eee ;
+    Padding-bottom : 5px ;
+}
+
+H3 {
+    Color : #2c3e50 ;
+    Margin : 15px 0 10px ;
+}
+
+P {
+    Margin : 10px 0 ;
+}
+Nav {
+    Background : #2c3e50 ;
+    Padding : 15px ;
+    Border-radius : 5px ;
+    Margin : 20px 0 ;
+}
+
+Nav h2 {
+    Color : white ;
+    Text-align : center ;
+    Border : none ;
+    Margin-top : 0 ;
+}
+
+Nav ul {
+    List-style : none ;
+    Text-align : center ;
+}
+
+Nav li {
+    Display : inline-block ;
+    Margin : 0 10px ;
+}
+
+Nav a {
+    Color : white ;
+    Text-decoration : none ;
+    Padding : 8px 15px ;
+    Background : #3498db ;
+    Border-radius : 3px ;
+    Display : inline-block ;
+}
+
+Nav a :hover {
+    Background : #2980b9 ;
+}
+
+Section {
+    Background : white ;
+    Padding : 20px ;
+    Border-radius : 5px ;
+    Margin : 25px 0 ;
+    Box-shadow : 0 2px 5px rgba(0,0,0,0.1) ;
+}
+
+Ul {
+    Padding-left : 20px ;
+    Margin : 10px 0 ;
+}
+
+Li {
+    Margin : 5px 0 ;
+}
+
+
+Table {
+    Width : 100% ;
+    Border-collapse : collapse ;
+    Margin : 15px 0 ;
+}
+
+Table, th, td {
+    Border : 1px solid #ddd ;
+}
+
+Th {
+    Background : #3498db ;
+    Color : white ;
+    Padding : 10px ;
+    Text-align : left ;
+}
+
+Td {
+    Padding : 8px 10px ;
+}
+
+Tr :nth-child(even) {
+    Background : #f9f9f9 ;
+}
+
+Form {
+    Background : #f9f9f9 ;
+    Padding : 20px ;
+    Border-radius : 5px ;
+    Margin-top : 15px ;
+}
+
+Legend {
+    Font-weight : bold ;
+    Margin-bottom : 15px ;
+    Color : #2c3e50 ;
+}
+
+Label {
+    Display : inline-block ;
+    Width : 150px ;
+    Margin : 5px 0 ;
+    Font-weight : bold ;
+}
+
+Input[type= »text »],
+Select {
+    Padding : 8px ;
+    Width : 250px ;
+    Border : 1px solid #ddd ;
+    Border-radius : 3px ;
+    Margin : 5px 0 ;
+}
+
+Input[type= »radio »] {
+    Margin-right : 5px ;
+}
+
+Button {
+    Background : #3498db ;
+    Color : white ;
+    Border : none ;
+    Padding : 10px 20px ;
+    Border-radius : 3px ;
+    Cursor : pointer ;
+    Margin-top : 10px ;
+}
+
+Button :hover {
+    Background : #2980b9 ;
+}
+
+
+@media (max-width : 600px) {
+    Body {
+        Padding : 10px ;
+    }
+    
+    Nav li {
+        Display : block ;
+        Margin : 5px 0 ;
+    }
+    
+    Input[type= »text »],
+    Select {
+        Width : 100% ;
+        Max-width : 250px ;
+    }
+    
+    Label {
+        Display : block ;
+        Width : 100% ;
+    }
+}
+
